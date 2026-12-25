@@ -3,7 +3,28 @@
 <title>A股互动问答关键词监控</title>
 <link>https://github.com/liuchao88/hudong-rss</link>
 <description>深交所互动易 + 上证e互动 董秘回答关键词监控（自动生成）</description>
-<lastBuildDate>Fri, 25 Dec 2026 18:20:26 +0800</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 20:20:36 +0800</lastBuildDate>
+<item>
+<title>[深交所互动易][紫光股份000938][GPU] 三季度末存货账面价值667亿元，较年初增长53%，前三季度已计提存货跌价损失9.34亿元，直接减少归</title>
+<link>https://irm.cninfo.com.cn/newircs/question/questionDetail?questionId=2429555283744759808</link>
+<guid isPermaLink="false">szse_2429555283744759808</guid>
+<pubDate>Fri, 25 Dec 2026 19:31:29 +0800</pubDate>
+<description><b>深交所互动易</b> | 紫光股份 (000938) | 命中关键词: GPU<br/><b>问:</b> 三季度末存货账面价值667亿元，较年初增长53%，前三季度已计提存货跌价损失9.34亿元，直接减少归母净利润6.99亿元。同时Q3毛利率仅10.5%。同业超聚变披露其毛利率已从8.58%回升至15.49%，而公司毛利率仍在下滑。请问：667亿存货中GPU及算力硬件占比多少？若GPU价格按市场预期下调，公司需追加计提多少减值？Q4及2027年毛利率回升的具体目标区间是多少？<br/><b>答:</b> 您好，公司前三季度毛利率波动的主要原因是产品结构变化，包括CT与IT产品的占比结构变化，以及IT产品中定制化产品与自有品牌产品的占比变化，这与当前互联网行业及算力需求旺盛密切相关。虽然毛利率有所波动，但得益于收入的强劲增长，公司1—9月毛利额仍实现较快增长。具体财务数据情况请关注公司披露的定期报告及相关公告。</description>
+</item>
+<item>
+<title>[深交所互动易][国投智能300188][大模型、AI] Qiko3.0被定义为首款“AI原生取证”产品、“检材进、报告出”，公司也测算了近20万套存量设备智</title>
+<link>https://irm.cninfo.com.cn/newircs/question/questionDetail?questionId=2434736303031291904</link>
+<guid isPermaLink="false">szse_2434736303031291904</guid>
+<pubDate>Fri, 25 Dec 2026 18:46:47 +0800</pubDate>
+<description><b>深交所互动易</b> | 国投智能 (300188) | 命中关键词: 大模型、AI<br/><b>问:</b> Qiko3.0被定义为首款“AI原生取证”产品、“检材进、报告出”，公司也测算了近20万套存量设备智能化升级的百亿增量空间。想问：这轮升级是一次性License更新收入，还是按调用量/SaaS持续收费？在“以AI对抗AI”（深伪、加密通讯、云端取证）趋势下，公司取证大模型一体机对外输出的商业模式是卖软硬一体，还是按案件量抽成？<br/><b>答:</b> 您好，1. Qiko3.0 及存量设备智能化升级，公司结合客户需求、项目方案采用适配的商务模式，包含软硬件销售、按调用量、SaaS 服务等多种方式。2. 取证大模型一体机以软硬一体交付为主要方式，同时公司持续探索多样化服务模式。不同项目商务安排存在差异，不存在统一的案件量抽成模式。相关业务拓展存在不确定性，敬请投资者理性投资，注意投资风险。感谢您的关注。</description>
+</item>
+<item>
+<title>[上证e互动][华阳股份600348][长协] 华阳股份(600348) 董秘，近期煤价比较坚挺，小幅走高，这种态势下会影响明年的长协价吗？长协价是</title>
+<link>https://sns.sseinfo.com/company.do?stockcode=600348</link>
+<guid isPermaLink="false">sse_1822566</guid>
+<pubDate>Thu, 24 Dec 2026 13:32:00 +0800</pubDate>
+<description><b>上证e互动</b> | 华阳股份 (600348) | 命中关键词: 长协<br/><b>问:</b> 华阳股份(600348) 董秘，近期煤价比较坚挺，小幅走高，这种态势下会影响明年的长协价吗？长协价是根据哪些因素制定的？ 昨天 13:32<br/><b>答:</b> 公司与主要客户签订煤炭中长期合同，也就是通常说的长协煤。长协价格按“基准价+浮动价”或月度调价机制执行，产地合同还要符合当地价格合理区间。</description>
+</item>
 <item>
 <title>[上证e互动][中航沈飞600760][产能爬坡] 中航沈飞(600760) 董秘您好，从公司2026年三季度财务数据上看，公司已经走出业绩向上的拐点（</title>
 <link>https://sns.sseinfo.com/company.do?stockcode=600760</link>
@@ -2164,26 +2185,5 @@
 <guid isPermaLink="false">szse_2427390429369966592</guid>
 <pubDate>Fri, 18 Dec 2026 16:00:06 +0800</pubDate>
 <description><b>深交所互动易</b> | 双乐股份 (301036) | 命中关键词: 光刻胶<br/><b>问:</b> 董秘你好， DIC、巴斯夫等海外巨头收缩颜料产能，是否为公司高性能颜料、面板光刻胶用颜料等高端品类带来进口替代和海外客户认证窗口？目前公司在汽车漆、纺丝母粒、油墨等高端应用上的客户认证是否有新进展？2026年内是否有望形成可披露的阶段性节点？”<br/><b>答:</b> 尊敬的投资者您好，高端的进口替代是公司的发展战略之一，公司积极推动高端产品的研发，以及不断改进和提升现有产品的性能。如后续发生达到披露标准的事项，公司将依规履行信息披露义务。感谢关注！</description>
-</item>
-<item>
-<title>[深交所互动易][双乐股份301036][提价] 尊敬的董秘你好，作为长期持股的中小投资者，高度关注公司11月18日酞菁系列提价2000元/吨的落地情</title>
-<link>https://irm.cninfo.com.cn/newircs/question/questionDetail?questionId=2422966175096332288</link>
-<guid isPermaLink="false">szse_2422966175096332288</guid>
-<pubDate>Fri, 18 Dec 2026 14:48:58 +0800</pubDate>
-<description><b>深交所互动易</b> | 双乐股份 (301036) | 命中关键词: 提价<br/><b>问:</b> 尊敬的董秘你好，作为长期持股的中小投资者，高度关注公司11月18日酞菁系列提价2000元/吨的落地情况。鉴于前期苯酐等原材料暴涨严重挤压毛利（Q3仅9.62%），请问目前下游客户对本次提价的接受度如何？公司是否观察到Q4毛利率出现止跌回升的积极信号？如果原材料价格回落，公司是否有进一步修复利润的举措？<br/><b>答:</b> 尊敬的投资者您好，本次调价是结合主要原材料价格变化、市场供需作出的销售价格调整。毛利率受原材料价格、产品结构、销量及期间费用等多重因素综合影响，具体财务数据请以公司定期报告为准。感谢关注！</description>
-</item>
-<item>
-<title>[深交所互动易][昆仑万维300418][大模型、AI、AI短剧] 尊敬的董秘您好，公司SkyProduction短剧工作台、SkyReels视频模型已实现AI工业化成</title>
-<link>https://irm.cninfo.com.cn/newircs/question/questionDetail?questionId=2423618048731361280</link>
-<guid isPermaLink="false">szse_2423618048731361280</guid>
-<pubDate>Thu, 17 Dec 2026 09:20:47 +0800</pubDate>
-<description><b>深交所互动易</b> | 昆仑万维 (300418) | 命中关键词: 大模型、AI、AI短剧<br/><b>问:</b> 尊敬的董秘您好，公司SkyProduction短剧工作台、SkyReels视频模型已实现AI工业化成片，目前DramaWave付费、FreeReels免费双平台高速增长。请问2026年四季度至2027年，公司在视频生成模型迭代、短剧产能提升、多语种全球化扩张、付费渗透率提升方面，是否有明确的商业化放量规划？谢谢！<br/><b>答:</b> 尊敬的投资者，您好！公司积极推进大模型、SkyProduction短剧工作台、AI短剧平台等业务商业化，相关规划请以公司公告为准，业务拓展进度存在不确定性，请理性看待。感谢您的关注！</description>
-</item>
-<item>
-<title>[深交所互动易][美锦能源000723][价格上涨] 近期焦炭期货价格大涨，是否利好公司？</title>
-<link>https://irm.cninfo.com.cn/newircs/question/questionDetail?questionId=2424481361853919232</link>
-<guid isPermaLink="false">szse_2424481361853919232</guid>
-<pubDate>Tue, 22 Dec 2026 15:29:56 +0800</pubDate>
-<description><b>深交所互动易</b> | 美锦能源 (000723) | 命中关键词: 价格上涨<br/><b>问:</b> 近期焦炭期货价格大涨，是否利好公司？<br/><b>答:</b> 您好！从当前市场情况来看，焦炭价格上涨对公司的影响是正向的，具体数据请以公司定期报告披露为准。感谢您的关注！</description>
 </item>
 </channel></rss>
